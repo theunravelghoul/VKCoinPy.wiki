@@ -1,1 +1,1 @@
-[Readme](https://github.com/theunravelghoul/VKCoinPy/wiki/Readme)
+[Readme](https://github.com/theunravelghoul/VKCoinPy/blob/master/README.md)
